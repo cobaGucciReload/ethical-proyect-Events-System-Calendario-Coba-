@@ -4,11 +4,11 @@
  
 |        Name         |          Rol          |
 |---------------------|-----------------------|
-| Vicor  E. Dominguez |        Tech Lead      |
-| Ángel  G. Ramirez   |   Frontend Developer  |
-| Feliep A. Coba      |     Logic Developer   |
-| Óscar  F. Lopez     | Integration Developer |
-| Miguel A. Machado   |       QA Auditor      |
+| Feliep A. Coba.     |        Tech Lead      |
+| Vicor  E. Dominguez |   Frontend Developer  |
+| Miguel A. Machado   |    Logic Developer    |
+| Ángel  G. Ramirez   | Integration Developer |
+| Óscar  F. Lopez     |       QA Auditor      |
 |---------------------|-----------------------| 
 
 ## Purpose
